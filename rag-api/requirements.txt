@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-text-splitters
+tiktoken
+langchain-core
+langchain-openai
+langchain-qdrant
+langchain-community
+sentence-transformers
+qdrant-client
+FlagEmbedding
+torch
+nest_asyncio
